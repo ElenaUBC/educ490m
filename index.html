@@ -22,7 +22,7 @@
     .required-readings p { margin: 0.5rem 0; }
     a { color: #1a0dab; }
     /* tabs */
-    .tabs { display: flex; gap: 4px; border-bottom: 1px solid #ccc; margin: 1.5rem 0 1rem; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid #ccc; margin: 1.5rem 0 1rem; }
     .tabs button { font-family: Georgia, serif; font-size: 0.95rem; background: #f4f4f4; border: 1px solid #ccc; border-bottom: none; border-radius: 6px 6px 0 0; padding: 8px 16px; cursor: pointer; color: #444; margin-bottom: -1px; }
     .tabs button[aria-selected="true"] { background: #fff; color: #222; font-weight: bold; border-bottom: 1px solid #fff; }
     .tab-panel[hidden] { display: none; }
@@ -36,6 +36,12 @@
     figure img { max-width: 100%; max-height: 640px; width: auto; height: auto; border: 1px solid #ddd; }
     .caption { text-align: center; font-size: 0.85rem; font-style: italic; color: #555; margin-top: 0; }
     .imglabel { margin-bottom: 0; font-size: 0.9rem; color: #555; }
+    /* IP7 */
+    #ip7 table.ip7-table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.9rem; }
+    #ip7 .ip7-table th, #ip7 .ip7-table td { border: 1px solid #ccc; padding: 6px 8px; vertical-align: top; text-align: left; }
+    #ip7 .ip7-table th { background: #f4f4f4; }
+    #ip7 p.ref { padding-left: 2em; text-indent: -2em; }
+    #ip7 li { margin: 0.3rem 0; }
   </style>
 </head>
 <body>
@@ -44,8 +50,10 @@
 
   <div class="tabs" role="tablist">
     <button role="tab" id="tab-ip1" aria-controls="ip1" aria-selected="true">IP1</button>
+    <button role="tab" id="tab-ip7" aria-controls="ip7" aria-selected="false">IP7</button>
     <button role="tab" id="tab-case-study" aria-controls="case-study" aria-selected="false">Case Study</button>
     <button role="tab" id="tab-ip2" aria-controls="ip2" aria-selected="false">IP2</button>
+    <button role="tab" id="tab-ip3" aria-controls="ip3" aria-selected="false">IP3</button>
   </div>
 
   <section id="ip1" class="tab-panel" role="tabpanel" aria-labelledby="tab-ip1">
@@ -94,6 +102,156 @@
     <p>Both Gee and Gee (2017) and Jenson and Burrell-Kim (2023) move beyond a narrow view of games as isolated entertainment or as tools for practicing traditional academic skills, instead emphasizing embodied interaction, social participation, and forms of learning and meaning-making that extend across digital and offline contexts.</p>
     <p>However, Gee and Gee are primarily concerned with how learning is distributed across networks of people, tools, spaces, and experiences in DTAL systems, whereas Jenson and Burrell-Kim place greater emphasis on games themselves as cultural and expressive media whose rules, procedures, and multimodal forms can constitute distinctive literacies and communicate meaning in ways comparable to literature or art.</p>
   </div>
+
+  </section>
+
+  <section id="ip7" class="tab-panel" role="tabpanel" aria-labelledby="tab-ip7" hidden>
+
+  <h2 style="margin-top: 0.5rem; border-bottom: none; color: #444;">Intellectual Production #7: Fullerton Ch. 1&ndash;3 Exercises</h2>
+
+    <h2>Exercise 1.3: Your Life as a Game</h2>
+    <p><strong>Question:</strong> List five areas of your life that could be games. Then briefly describe a possible underlying game structure for each. (Fullerton, 2024, Exercise 1.3)</p>
+    <p><strong>Answer</strong></p>
+    <ol>
+    <li><strong>Tidying and cleaning.</strong> Divide the work into sub-tasks and award points for completing them. To increase engagement, add fun obstacles or silly challenges (e.g., wipe the countertops while dancing, pick up the kids' toys while reciting a poem).
+    </li>
+    <li><strong>Studying.</strong> The big reward and feedback come at the end, through grading. Smaller time-sensitive challenges run throughout the term, with a boss-level exam or project at the end. Part of it is a team challenge, but it is mostly individual. There is a story of what I am trying to accomplish and why I am studying. There are characters: teachers, peers, my laptop. Obstacles include competing priorities and the clock. My resources of energy and concentration are limited, and I have to "mine" them by sleeping, eating, and resting.
+    </li>
+    <li><strong>Getting from place to place.</strong> The end goal is to get there, on time. Along the way there are mini-games: crossing the street, noticing nature and taking mental pictures, picking the most efficient route, navigating traffic and sharing the road, and speed challenges when I am biking. Obstacles are physical, time-based, and luck-based (like a traffic jam).
+    </li>
+    <li><strong>Planning logistics for the day's activities.</strong> The challenge is getting from point to point within the required time while picking up the correct passengers (usually my kids) and navigating traffic and unpredictability. Layered on top is uncertainty: will a given passenger on a given trip be hungry, wearing dirty clothes, or otherwise uncooperative? Unplanned stops or trips home mean the challenge keeps changing, even on repeat play sessions. Being late costs points, while arriving on time with a passenger in a meltdown wipes my score back to 0. The point system is tricky because things change unexpectedly and reward priorities are uncertain. For example, I lose major points for skipping family meals but save a trip home by bringing snacks and feeding passengers on the road.
+    </li>
+    <li><strong>Scheduling my day.</strong> This is a game I like to play. It starts as a puzzle, but "winning" is not just finding the most efficient schedule. I also have to carry it out despite unpredictability, fluctuating energy and motivation, random life events, and the influence of others. If I am the character, my limited resources are time, energy, money, and food, along with deadlines and other players' and NPCs' windows for cooperation. The constraints are enormous and the goals compete with each other. At the end of the day, a perfect plan can fall through and earn the player only consolation points. But we keep trying.
+    </li></ol>
+    <h2>Exercise 1.5: Your Childhood</h2>
+    <p><strong>Question:</strong> List ten games you played as a child, for example, hide and seek, four square, and tag. Briefly describe what was compelling about each of those games. (Fullerton, 2024, Exercise 1.5)</p>
+    <p><strong>Answer</strong></p>
+    <ol>
+    <li><strong>Hide and seek.</strong> It requires strategy, and I could improve my skills over time. I had to think from the opponent's perspective and plan my time. The reward is immediate at the end of the countdown and grows the longer I stay hidden (until I'm found or bored). There's an extra reward when found: shared enjoyment of the seeker's success, compliments on my spot, funny situations.
+    </li>
+    <li><strong>Tic-tac-toe.</strong> Easy and quick to play, with nothing needed but paper and a pencil. A round takes a minute, so we could play again and again, which took the sting out of losing. It was also one of the few games adults played with kids, so it was a way to play together.
+    </li>
+    <li><strong>Tag.</strong> My peers were visibly engaged, running and laughing, so joining in felt socially validating. It's easy to play and start anywhere, because most people already know the rules (low floor; Burke &amp; Kafai, 2014, p. 696), so nothing needs explaining.
+    </li>
+    <li><strong>Volleyball.</strong> A good workout without feeling like work, because my attention was on the ball and the team, not the effort. It was also time to socialize. The objective and steps are clear: keep the ball off your side and get it back over the net in three touches or fewer.
+    </li>
+    <li><strong>Competitive swimming.</strong> A clear, measurable objective: finish first. I wanted to be the best, and the clock showed exactly how close I was getting. It was also physically rewarding.
+    </li>
+    <li><strong>Ticket to Ride.</strong> More complex gameplay than the games I played before, with planning across the whole game. It was a gift from a relative, which made it special. It had an educational side (learning cities and routes on the map), and the in-person multiplayer social aspect brought people together around the table.
+    </li>
+    <li><strong>Mafia.</strong> Social, in person, and easy to play with a big group. The detective story gives everyone a role, and the same game can turn funny or serious depending on who is playing. The psychological component made it appealing and almost never boring.
+    </li>
+    <li><strong>Snake.</strong> Easy to access because it came pre-installed, so it was always there. The rules and procedures are simple, but the game gets harder as the snake grows, so the challenge grows with your skill. The player competes with herself, trying to beat her own score.
+    </li>
+    <li><strong>Tetris.</strong> A puzzle with satisfying visuals, like a piece fitting into place and a line clearing. Rounds are quick and small, so it's easy to play anywhere in a few spare minutes. The player competes with herself.
+    </li>
+    <li><strong>Restaurateur.</strong> Tied to my real-life aspirations in hospitality. Small, easy tasks produce rewards almost immediately, and the game becomes more complex as the player progresses, so there's always a next goal.
+    </li></ol>
+    <h2>Exercise 2.3: Objectives</h2>
+    <p><strong>Question:</strong> List five games, and in one sentence per game, describe the objective in each game. (Fullerton, 2024, Exercise 2.3)</p>
+    <p><strong>Answer</strong></p>
+    <ol>
+    <li><strong>Ticket to Ride:</strong> score the most points by claiming train routes and completing the secret destination tickets you chose to keep.
+    </li>
+    <li><strong>Mafia:</strong> if you're a townsperson, find and vote out all the mafia members; if you're mafia, eliminate townspeople until you equal or outnumber them.
+    </li>
+    <li><strong>Hide and seek:</strong> as the seeker, find everyone; as a hider, stay unfound for as long as possible.
+    </li>
+    <li><strong>Tetris:</strong> clear lines by completing horizontal rows, surviving as long as possible before the blocks reach the top.
+    </li>
+    <li><strong>Volleyball:</strong> score points by grounding the ball on the other team's side of the net, winning sets before the other team does.
+    </li></ol>
+    <h2>Exercise 2.4: Rules</h2>
+    <p><strong>Question:</strong> Can you think of a game that has no rules? If so, describe it. How about one rule? Why is this exercise difficult? (Fullerton, 2024, Exercise 2.4)</p>
+    <p><strong>Answer</strong></p>
+    <p><strong>No rules:</strong> Playing with a balloon: batting it into the air, watching it float down, tapping it again. There's no objective, no winning or losing. But you can't play with a balloon for long without adding a rule. Almost immediately someone says "don't let it touch the floor," and at that moment it becomes a game. So an activity with no rules is just a play activity, not a game.</p>
+    <p><strong>One rule:</strong> "Don't let the balloon touch the floor." This one rule does several jobs at once. It sets the objective (keep it up), creates conflict (the balloon drifts unpredictably, so you have to keep chasing it), and decides the outcome (it touches the floor, you lose). Counting hits even gives you a score to beat next time.</p>
+    <p><strong>Why this is difficult:</strong> a game is rule-based by definition (Fullerton, 2024, Chapter 2), so a game with no rules can't really exist. Searching for one shows how quickly we add rules to free play, because the rule is what makes it engaging. It also shows how many rules hide inside even one rule: who is playing, which room counts, when the game starts and ends.</p>
+    <h2>Exercise 2.5: Conflict</h2>
+    <p><strong>Question:</strong> Compare and contrast the conflict in football to the conflict in poker. Describe how each game creates conflict for the players. (Fullerton, 2024, Exercise 2.5)</p>
+    <p><strong>Answer</strong></p>
+    <p>Fullerton seems to mean North American football, but I'm using soccer, the football I know best (the way it's played in Russia and Europe).</p>
+    <p>Fullerton (2024, Chapter 2) says conflict comes from a game's rules and procedures, which stop players from reaching the objective directly. In Chapter 3, she names three sources of conflict: obstacles, opponents and dilemmas. Soccer and poker use all three, but in different amounts. Soccer's conflict is mostly physical and visible, with strategic dilemmas for the coach and players. Poker's is mostly hidden and psychological.</p>
+    <p><strong>Soccer</strong></p>
+    <ul>
+    <li><strong>Opponents:</strong> the other team, whose objective is to stop us from scoring and to score on us. Their goalkeeper is the last opponent between the ball and the net.
+    </li>
+    <li><strong>Obstacles:</strong> the length of the field and the distance to the other team's goal. Other players' bodies are obstacles too: even a clean kick can hit someone and change direction. The goal itself is a small target, with a frame the ball can bounce off. Running on grass for 90 minutes tests stamina. The rules add more: you can't use your hands, and the offside rule limits where you can stand.
+    </li>
+    <li><strong>Dilemmas:</strong> soccer has dilemmas for the coach and for the players.
+    <ul>
+    <li><strong>Who plays where:</strong> the coach decides who goes on the field and in what position.
+    </li>
+    <li><strong>Attack or defend:</strong> if attackers push up toward the other team's goal, they leave their own goalkeeper with fewer defenders. If the ball bounces the other way and the other team counterattacks, those attackers are too far away to protect their goal.
+    </li>
+    <li><strong>How to spend energy:</strong> if players run hard from the start, they may be too exhausted to keep going in the second half.
+    </li>
+    <li><strong>Substitute or stay:</strong> when a player is tired, is it better to switch them out or keep them in the game? A team can make only a few substitutions, so each one counts.
+    </li>
+    <li><strong>Protect a lead or go for another goal:</strong> a team that is one goal ahead near the end may stop trying to score. Instead, they keep passing the ball among themselves so the other team can't make a move.
+    </li>
+    <li><strong>Shoot or pass:</strong> on offence, who will try to score? The player with the ball can shoot or pass to a teammate in a better position.
+    </li></ul>
+    </li></ul>
+    <p><strong>Poker</strong></p>
+    <ul>
+    <li><strong>Opponents:</strong> everyone at the table. There is only one winner of each pot, so every other player is an opponent.
+    </li>
+    <li><strong>Obstacles:</strong> the cards. The deck is finite and shuffled into a fixed order at the start, so you don't know which card you'll get next. The card you need may be in an opponent's hand, or it may not have come up yet. Chance itself is the obstacle.
+    </li>
+    <li><strong>Dilemmas:</strong> this is where poker's conflict really lives, because you play your opponents, not just your cards. In some versions, like five-card draw, choosing which cards to trade in is a dilemma. In Texas Hold'em, the version on TV, you can't trade cards: each player gets two private cards, and five shared cards are dealt face up in stages (three, then one, then one more). There is a betting round before the shared cards and after each new stage, so the dilemmas come back every round:
+    <ul>
+    <li><strong>Stay in or fold:</strong> Fullerton's (2024, Chapter 3) own example of a dilemma. With each new shared card, your hand may get better or worse, so you decide again.
+    </li>
+    <li><strong>Chasing a card:</strong> if you need one more card to finish a strong hand, is it worth paying to see the next card? This is where the odds come in.
+    </li>
+    <li><strong>How much to bet:</strong> check, call or raise, or decide the pot is already big enough, or too big, for your hand. A bet is partly math and partly a message to the others: a big bet can mean a strong hand or a bluff.
+    </li>
+    <li><strong>What to show:</strong> how to hide information about your cards, or how to give false information by bluffing.
+    </li>
+    <li><strong>What to believe:</strong> when I read another player, is it real, or are they faking it?
+    </li>
+    <li><strong>Where you sit:</strong> players who act later see what everyone else did first, so your position changes how safe each choice is.
+    </li></ul>
+    </li></ul>
+    <p><strong>Comparison:</strong> both games use all three sources of conflict, but in different ways. Soccer's dilemmas are about positioning, timing and energy, and everyone can see the results on the field. Poker's dilemmas are about information: what you know, what you show and what you believe, so much of the conflict happens in the players' heads.</p>
+    <h2>Exercise 3.2: Three-Player Tic-Tac-Toe</h2>
+    <p><strong>Question:</strong> Create a version of tic-tac-toe that works for three players. You might need to change the size of the board or other elements of the game to do this. (Fullerton, 2024, Exercise 3.2)</p>
+    <p><strong>Answer</strong></p>
+    <p><strong>The Freezer.</strong> Same 3×3 setup, with Player 1 (X) and Player 2 (O). Player 3 is the Freezer: at the start of each round, before X and O move, the Freezer "freezes" one empty square so that no one can place a mark there. The freeze lasts one round, then the square opens up again. Players draw their roles at the start of each game. The Freezer can actively help one player or try to prolong the game. The Freezer picks an objective at the start of each game and announces it to everyone: for example, help Player 2 win (the Freezer also wins if that happens) or force a draw (the Freezer wins if the game ends in a draw). The objective isn't secret because, like the original tic-tac-toe, the game is meant to be quick and played many times.</p>
+    <h2>Exercise 3.4: Objectives</h2>
+    <p><strong>Question:</strong> List ten of your favorite games and name the objective for each. Do you see any similarities in these games? Try to define the type or types of games that appeal to you. (Fullerton, 2024, Exercise 3.4)</p>
+    <p><strong>Answer</strong></p>
+    <p><strong>Fullerton's 10 objective types:</strong> capture, chase, race, alignment, rescue/escape, forbidden act, construction, exploration, solution, outwit. She notes the most interesting games <strong>mix</strong> objectives (e.g., real-time strategy mixes war with construction; Fullerton, 2024, Chapter 3).</p>
+    <table class="ip7-table">
+    <tr><th>Game</th><th>Objective</th><th>Objective type (Ch. 3)</th></tr>
+    <tr><td>Hide and seek</td><td>Seeker finds everyone; hiders stay unfound longest</td><td>Chase</td></tr>
+    <tr><td>Tic-tac-toe</td><td>Get three marks in a row</td><td>Alignment</td></tr>
+    <tr><td>Tag</td><td>Avoid being "it" / tag someone else</td><td>Chase</td></tr>
+    <tr><td>Volleyball</td><td>Ground the ball on the other side to win sets</td><td>Race (first team to 25 points wins a set)</td></tr>
+    <tr><td>Competitive swimming</td><td>Finish the distance first</td><td>Race</td></tr>
+    <tr><td>Ticket to Ride</td><td>Most points from routes and destination tickets</td><td>Construction + race</td></tr>
+    <tr><td>Mafia</td><td>Town eliminates the mafia, or mafia outnumbers the town</td><td>Outwit or solution (depending on role)</td></tr>
+    <tr><td>Snake</td><td>Eat as much as possible without hitting a wall or yourself</td><td>Construction (closest fit: you grow and steer a longer and longer snake)</td></tr>
+    <tr><td>Tetris</td><td>Clear rows for as long as possible</td><td>Alignment</td></tr>
+    <tr><td>Restaurateur</td><td>Build and grow a successful restaurant</td><td>Construction</td></tr>
+    </table>
+    <p><strong>Similarities:</strong> most of my favourites are either social games where I read other people (hide and seek, tag, Mafia, volleyball) or solo games of building and arranging (Tetris, Snake, Restaurateur, Ticket to Ride). Race and construction come up the most, followed by chase and alignment. Few of them are about capturing or destroying. I'm drawn to games with simple procedures that grow more complex, quick feedback, and a sense of planning toward something. </p>
+    <h2>Exercise 3.6: Rules Restricting Actions</h2>
+    <p><strong>Question:</strong> There are many types of rules that restrict action. Here is a list of games: Twister, Pictionary, Scrabble, Operation, and Pong. What rules within these games restrict player actions? (Fullerton, 2024, Exercise 3.6)</p>
+    <p><strong>Answer</strong></p>
+    <table class="ip7-table">
+    <tr><th>Game</th><th>Rules that restrict action</th><th>What the restriction does</th></tr>
+    <tr><td>Twister</td><td>Hands and feet must go on the colour the spinner calls; no elbow or knee may touch the mat; you can't move a limb unless told to</td><td>Turns standing on a mat into a balance challenge</td></tr>
+    <tr><td>Pictionary</td><td>The drawer can't speak, gesture, or write letters or numbers; there's a time limit</td><td>Forces communication through drawing alone</td></tr>
+    <tr><td>Scrabble</td><td>Words must be in the dictionary and connect to tiles already on the board; no proper nouns; you use only the 7 tiles on your rack</td><td>Limits what you can spell and where</td></tr>
+    <tr><td>Operation</td><td>You may touch only the pieces with the tweezers; touching the metal edge buzzes and ends your turn</td><td>Makes a simple task a test of a steady hand</td></tr>
+    <tr><td>Pong</td><td>You can move your paddle only up and down along your edge</td><td>Reduces play to timing and positioning</td></tr>
+    </table>
+    <p>In every case, the restriction is what creates the challenge. Without it, Pictionary is just telling someone the word, and Operation is just picking things out of a box.</p>
+    <h2>References</h2>
+    <p class="ref">Burke, Q., &amp; Kafai, Y. B. (2014). Decade of game making for learning: From tools to communities. In M. C. Angelides &amp; H. Agius (Eds.), <em>Handbook of digital games</em> (pp. 689–709). John Wiley &amp; Sons.</p>
+    <p class="ref">Fullerton, T. (2024). <em>Game design workshop: A playcentric approach to creating innovative games</em> (5th ed.). A K Peters/CRC Press. <a href="https://doi.org/10.1201/9781003460268" target="_blank">https://doi.org/10.1201/9781003460268</a> </p>
 
   </section>
 
@@ -309,6 +467,12 @@
   <p>The player joins an after-school game-making club and makes a game with a partner, Sam. Burke and Kafai’s house (low floors, high ceilings, wide walls and new windows) is the map of the story, and the three coding challenges come from pairs in Denner et al.’s study. The choices follow their six kinds of pair interaction that help or hinder intrepid exploration.</p>
   <p>The story uses images, text and sound. Please turn your sound on.</p>
   <p style="margin-top: 1.2rem;"><a href="ip2/index.html" target="_blank" style="display: inline-block; background: #1f2a44; color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 6px; font-weight: bold;">Play Two at One Keyboard &rarr;</a></p>
+
+  </section>
+
+  <section id="ip3" class="tab-panel" role="tabpanel" aria-labelledby="tab-ip3" hidden>
+
+  <h2 style="margin-top: 0.5rem; border-bottom: none; color: #444;">Intellectual Production #3</h2>
 
   </section>
 
